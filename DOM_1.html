@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Example</title>
+    <style>
+        #box {
+            width: 200px;
+            padding: 20px;
+            background-color: lightcoral;
+            text-align: center;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 id="heading">Welcome to DOM</h2>
+
+    <button onclick="changeContent()">click Me</button>
+
+    <div id="box">This is a box</div>
+
+    <script>
+        function changeContent() {
+            // Accessing element using DOM
+            document.getElementById("heading").innerHTML = "DOM Updated";
+
+            // change styles
+            document.getElementById("box").style.background = "orangered";
+            document.getElementById("box").style.color = "yellow";
+            document.getElementById("box").innerHTML = "Content changed using DOM";
+        }
+    </script>
+</body>
+</html>
